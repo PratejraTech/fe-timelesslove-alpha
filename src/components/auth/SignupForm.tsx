@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useForm, Controller } from 'react-hook-form';
 import { motion } from 'motion/react';
 import { useAuth } from '../../contexts/AuthContext';
-import { UserRole } from '../../lib/supabase';
+import type { UserRole } from '../../lib/supabase';
 import { Eye, EyeOff, Users, Loader2, Sparkles } from 'lucide-react';
 import { GlassInput } from '../../app/components/ui/glass-input';
 import { GlassButton } from '../../app/components/ui/glass-button';

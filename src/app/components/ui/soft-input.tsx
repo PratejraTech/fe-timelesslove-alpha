@@ -1,5 +1,6 @@
 import React from "react";
-import { motion, HTMLMotionProps } from "motion/react";
+import { motion } from "motion/react";
+import type { HTMLMotionProps } from "framer-motion";
 import { cn } from "./utils";
 import { Eye, EyeOff, AlertCircle, CheckCircle2 } from "lucide-react";
 

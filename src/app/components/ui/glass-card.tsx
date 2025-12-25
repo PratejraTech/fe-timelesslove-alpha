@@ -23,7 +23,8 @@
 
 import React from "react";
 import { cn } from "../../../lib/utils";
-import { motion, HTMLMotionProps } from "motion/react";
+import { motion } from "motion/react";
+import type { HTMLMotionProps } from "framer-motion";
 
 interface GlassCardProps extends HTMLMotionProps<"div"> {
   children: React.ReactNode;

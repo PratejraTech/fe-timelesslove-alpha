@@ -21,7 +21,8 @@
 
 import * as React from "react";
 import { cn } from "../../../lib/utils";
-import { motion, HTMLMotionProps } from "motion/react";
+import { motion } from "motion/react";
+import type { HTMLMotionProps } from "framer-motion";
 import { Loader2 } from "lucide-react";
 
 interface GlassButtonProps extends Omit<HTMLMotionProps<"button">, "ref"> {

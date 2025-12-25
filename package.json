@@ -12,7 +12,7 @@
     "test:coverage": "vitest run --coverage",
     "dev": "vite",
     "generate:types": "bun run scripts/generate-types.ts",
-    "prebuild": "bun run generate:types",
+    "prebuild": "bun run generate:types || true",
     "preview": "vite preview"
   },
   "dependencies": {

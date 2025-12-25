@@ -5,7 +5,8 @@
  */
 
 import React, { ElementType, ComponentPropsWithoutRef } from 'react';
-import { motion, HTMLMotionProps, Variants } from 'motion/react';
+import { motion, Variants } from 'motion/react';
+import type { HTMLMotionProps } from 'framer-motion';
 import { designTokens, FontSizeToken } from './tokens';
 
 // Type utilities for polymorphic component

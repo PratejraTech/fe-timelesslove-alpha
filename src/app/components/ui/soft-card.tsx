@@ -1,5 +1,6 @@
 import * as React from "react";
-import { motion, HTMLMotionProps } from "motion/react";
+import { motion } from "motion/react";
+import type { HTMLMotionProps } from "framer-motion";
 import { cn } from "./utils";
 
 export interface SoftCardProps extends Omit<HTMLMotionProps<"div">, "children"> {

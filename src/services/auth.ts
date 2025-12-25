@@ -1,4 +1,5 @@
-import { supabase, UserProfile } from '../lib/supabase';
+import { supabase } from '../lib/supabase';
+import type { UserProfile } from '../lib/supabase';
 
 export interface LoginCredentials {
   email: string;

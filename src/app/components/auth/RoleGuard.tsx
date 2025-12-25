@@ -1,6 +1,6 @@
 import React from 'react';
 import { useAuth } from '../../../contexts/AuthContext';
-import { UserRole } from '../../../lib/supabase';
+import type { UserRole } from '../../../lib/supabase';
 import { Navigate } from 'react-router-dom'; // Assuming react-router is used, but this project seems to use conditional rendering in Dashboard. 
 // Wait, the project uses 'currentView' state in Dashboard.tsx, not real routing?
 // App.tsx renders Dashboard or LandingPage.

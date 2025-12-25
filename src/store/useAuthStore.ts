@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import type { Session, User } from '@supabase/supabase-js';
-import { supabase, UserProfile } from '../lib/supabase';
+import { supabase } from '../lib/supabase';
+import type { UserProfile } from '../lib/supabase';
 
 interface AuthState {
   session: Session | null;
